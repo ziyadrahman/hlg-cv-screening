@@ -8,4 +8,6 @@ Google Apps Script tool: Form → Sheet → AI score → HR approval → email.
 4. Add GEMINI_API_KEY in Project Settings → Script Properties.
 5. Run verifySetup, installTriggers and installHrDecisionTrigger.
 
-AI model: gemini-3.8-flash
+## AI models
+- Main: gemini-3.8-flash
+- Backup: gemini-3.5-flash-lite (used if the main model is busy or rate-limited)
